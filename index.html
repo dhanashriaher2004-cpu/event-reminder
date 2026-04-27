@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Event Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📊 Event Reminder Dashboard</h1>
+
+<div class="container">
+
+  <!-- Add Event -->
+  <div class="card">
+    <h2>Add Event</h2>
+    <input id="title" placeholder="Event Title">
+    <input type="date" id="date">
+    <input type="time" id="time">
+    <button onclick="addEvent()">Add Event</button>
+    <p id="msg"></p>
+  </div>
+
+  <!-- Stats -->
+  <div class="card">
+    <h2>Statistics</h2>
+    <p>Total Events: <span id="total">0</span></p>
+    <p>Today's Events: <span id="todayCount">0</span></p>
+    <button onclick="clearAll()">Clear All</button>
+  </div>
+
+</div>
+
+<h2>📅 All Events</h2>
+<ul id="eventList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
